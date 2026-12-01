@@ -1,12 +1,15 @@
 # GitHub Daily Trends
 
-Daily snapshots of GitHub's trending repositories, captured from [GitHub Trending](https://github.com/trending).
+Daily Chinese summaries of GitHub's trending repositories, captured from [GitHub Trending](https://github.com/trending).
 
 - Schedule: every day at 09:00 Asia/Shanghai
-- Snapshot format: `YYYY-MM-DD.md`
-- Each snapshot records the repository, description, language, total stars, total forks, and stars gained in the selected period when available.
-- Historical snapshots are retained; a repeated run for the same date should update that date's file rather than create a duplicate.
+- Archive layout: `snapshots/YYYY-MM/YYYY-MM-DD.md`
+- Each report explains what trending projects do and summarizes current momentum, with repository links, language, total stars, and stars gained that day when available.
+- Historical reports are retained. If a run repeats for the same date, update that date's file rather than creating a duplicate.
 
 ## Archive
 
-Snapshots are stored in [`snapshots/`](./snapshots/).
+Reports are grouped by month under [`snapshots/`](./snapshots/), for example:
+
+- [November 2026](./snapshots/2026-11/)
+- [December 2026](./snapshots/2026-12/)
